@@ -24,6 +24,9 @@ if ($isAuthenticated) {
     }
 }
 ?>
+<?php
+header('Content-Type: text/html; charset=UTF-8');
+?>
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
