@@ -1,6 +1,6 @@
-# Datu Emir C. Bahjin III — Bento QA & BSCS Portfolio (ADS 123)
+# Datu Emir C. Bahjin III — Burgundy Editorial QA & BSCS Portfolio (ADS 123)
 
-A framework-free **HTML + CSS + Vanilla JS + PHP + MySQL** Bento-grid portfolio with Light/Dark theme switching, native contact dialog modal, normalized relational MySQL schema, and an authenticated Admin CMS.
+A framework-free **HTML + CSS + Vanilla JS + PHP + MySQL** editorial-style portfolio with burgundy accents in both Light and Dark themes, a native contact dialog modal, normalized relational MySQL schema, and an authenticated Admin CMS.
 
 ## Database Architecture (ADS 123 Highlights)
 - **Normalized Schema (`database/schema.sql`):**

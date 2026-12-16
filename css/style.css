@@ -1,63 +1,64 @@
 /* ==========================================================================
-   Design Tokens — Light Mode Default + Dark Mode Switch
-   Distinct Emerald-Teal QA Bento Theme (Zero Frameworks)
+   Design Tokens — Minimal Dark Burgundy Theme
+   Light mode remains available through the theme toggle.
    ========================================================================== */
 :root {
-    --bg: #f1f5f4;
-    --bg-pattern: rgba(15, 118, 110, 0.045);
+    --bg: #faf6f5;
+    --bg-pattern: rgba(118, 46, 73, 0.045);
     --card: #ffffff;
-    --subcard: #f7faf9;
-    --chip: #edf3f1;
-    --chip-hover: #dfece7;
-    --border: #dce5e2;
-    --border-strong: #c5d3ce;
-    --ink: #0f172a;
-    --muted: #475569;
-    --subtle: #64748b;
-    --accent: #0f766e;
-    --accent-bright: #059669;
-    --accent-soft: rgba(15, 118, 110, 0.1);
-    --primary: #0f766e;
-    --primary-hover: #0d5e58;
+    --subcard: #f7f0f2;
+    --chip: #f1e7ea;
+    --chip-hover: #e8d7de;
+    --border: #eadde1;
+    --border-strong: #d5bdc6;
+    --ink: #2c1b22;
+    --muted: #65545c;
+    --subtle: #88757c;
+    --accent: #762e49;
+    --accent-bright: #94445f;
+    --accent-soft: rgba(118, 46, 73, 0.1);
+    --primary: #762e49;
+    --primary-hover: #612039;
     --primary-ink: #ffffff;
-    --node-active: #0f766e;
-    --node-ring: #cbd5e1;
+    --node-active: #762e49;
+    --node-ring: #d5bdc6;
     --danger: #dc2626;
     --danger-soft: rgba(220, 38, 38, 0.1);
     --success: #16a34a;
     --success-soft: rgba(22, 163, 74, 0.12);
     --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 4px 14px rgba(15, 23, 42, 0.03);
-    --shadow-hover: 0 6px 20px rgba(15, 118, 110, 0.09);
+    --shadow-hover: 0 6px 20px rgba(118, 46, 73, 0.09);
     --sans-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --mono-font: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
 :root[data-theme="dark"] {
-    --bg: #090d11;
-    --bg-pattern: rgba(16, 185, 129, 0.035);
-    --card: #11161d;
-    --subcard: #161d26;
-    --chip: #1c2530;
-    --chip-hover: #253140;
-    --border: #222b36;
-    --border-strong: #323f4f;
-    --ink: #f1f5f9;
-    --muted: #94a3b8;
-    --subtle: #64748b;
-    --accent: #10b981;
-    --accent-bright: #34d399;
-    --accent-soft: rgba(16, 185, 129, 0.14);
-    --primary: #10b981;
-    --primary-hover: #059669;
-    --primary-ink: #04241a;
-    --node-active: #10b981;
-    --node-ring: #334155;
+    --bg: #100b0e;
+    --bg-pattern: transparent;
+    --card: #171014;
+    --subcard: #1e161b;
+    --chip: #261b21;
+    --chip-hover: #33212a;
+    --border: #36242c;
+    --border-strong: #4b333d;
+    --ink: #f3edf0;
+    --muted: #b8aab1;
+    --subtle: #98858e;
+    --accent: #d08ca4;
+    --accent-bright: #e3a9bc;
+    --accent-soft: rgba(208, 140, 164, 0.12);
+    --primary: #a34767;
+    --primary-hover: #bd5b7a;
+    --primary-ink: #fff7fa;
+    --node-active: #d08ca4;
+    --node-ring: #4b333d;
     --danger: #f87171;
     --danger-soft: rgba(248, 113, 113, 0.14);
     --success: #4ade80;
     --success-soft: rgba(74, 222, 128, 0.14);
-    --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.35);
-    --shadow-hover: 0 8px 24px rgba(16, 185, 129, 0.1);
+    --shadow-card: none;
+    --shadow-hover: none;
+    color-scheme: dark;
 }
 
 *, *::before, *::after {
@@ -277,7 +278,7 @@ a:hover {
     flex-shrink: 0;
     border: 2px solid var(--border-strong);
     background: var(--subcard);
-    box-shadow: 0 4px 14px rgba(15, 118, 110, 0.12);
+    box-shadow: 0 4px 14px rgba(118, 46, 73, 0.12);
 }
 
 .profile-img {
@@ -558,7 +559,7 @@ a:hover {
 
 .timeline-item.is-active .timeline-period-pill {
     background: var(--accent-soft);
-    border-color: rgba(15, 118, 110, 0.25);
+    border-color: rgba(118, 46, 73, 0.25);
     color: var(--accent);
 }
 
@@ -858,7 +859,7 @@ a:hover {
     font-size: 0.85rem;
     font-weight: 700;
     cursor: pointer;
-    box-shadow: 0 8px 24px rgba(15, 118, 110, 0.28);
+    box-shadow: 0 8px 24px rgba(118, 46, 73, 0.28);
     transition: transform 150ms ease, background-color 150ms ease;
 }
 
@@ -1415,139 +1416,157 @@ dialog.bento-dialog::backdrop {
     }
 }
 
-/* Minimal dark presentation */
-:root[data-theme="dark"] {
-    --bg: #0c100e;
-    --bg-pattern: transparent;
-    --card: #121714;
-    --subcard: #171d19;
-    --chip: #1c2420;
-    --chip-hover: #26312a;
-    --border: #28322c;
-    --border-strong: #39463d;
-    --ink: #edf2ee;
-    --muted: #a5b0a8;
-    --subtle: #7f8c83;
-    --accent: #a6c4ae;
-    --accent-bright: #c1d5c6;
-    --accent-soft: rgba(166, 196, 174, 0.1);
-    --primary: #a6c4ae;
-    --primary-hover: #bdd2c3;
-    --primary-ink: #142019;
-    --node-active: #a6c4ae;
-    --node-ring: #39463d;
-    --shadow-card: none;
-    --shadow-hover: none;
-    --sans-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    --mono-font: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-    color-scheme: dark;
-}
-
+/* Burgundy editorial presentation */
 :root[data-theme="dark"] .theme-thumb {
     transform: translateX(18px);
 }
 
 body {
-    background-image: none;
+    background-image: radial-gradient(ellipse at 50% -20%, var(--accent-soft), transparent 58%);
+    background-attachment: fixed;
     font-size: 0.95rem;
     line-height: 1.65;
 }
 
 .page-shell {
-    width: min(100% - 3rem, 72rem);
-    padding: 36px 0 52px;
+    width: min(100% - 3rem, 74rem);
+    padding: 48px 0 56px;
 }
 
-.bento-card,
 .admin-card,
 .admin-summary-card,
 .login-card {
-    border-radius: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
     box-shadow: none;
 }
 
 .bento-card {
-    padding: 26px;
+    padding: 28px 0;
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--border);
+    border-radius: 0;
+    box-shadow: none;
 }
 
-.bento-card:hover,
+.bento-card:hover {
+    border-color: var(--border-strong);
+}
+
 .subcard:hover {
     transform: none;
     box-shadow: none;
 }
 
 .profile-header {
-    align-items: center;
-    margin-bottom: 20px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    padding: 28px 0 30px;
+    border-top: 3px solid var(--accent);
 }
 
 .profile-avatar-frame {
-    width: 88px;
-    height: 88px;
+    width: 96px;
+    height: 120px;
     border: 1px solid var(--border-strong);
-    border-radius: 50%;
+    border-radius: 5px;
     box-shadow: none;
 }
 
+.profile-identity {
+    align-items: flex-start;
+    gap: 26px;
+}
+
 .profile-name-row h1 {
-    font-weight: 700;
-    letter-spacing: -0.035em;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 500;
+    letter-spacing: -0.045em;
+    line-height: 1.08;
 }
 
 .verified-badge,
 .profile-status-pill,
 .card-tag {
-    font-family: var(--sans-font);
-    font-size: 0.75rem;
+    font-family: var(--mono-font);
+    font-size: 0.68rem;
     font-weight: 500;
-    letter-spacing: 0;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
 }
 
 .profile-status-pill {
-    border-radius: 6px;
+    padding: 2px 0 2px 10px;
+    border: 0;
+    border-left: 2px solid var(--accent);
+    border-radius: 0;
     background: transparent;
 }
 
-.bento-grid,
-.bento-row-main,
+.bento-grid {
+    gap: 0;
+}
+
+.bento-row-main {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: clamp(28px, 5vw, 68px);
+    align-items: start;
+}
+
 .bento-stack {
-    gap: 18px;
+    gap: 0;
+}
+
+#experience {
+    padding-left: 26px;
+    border-left: 1px solid var(--border);
 }
 
 .card-header-row {
-    margin-bottom: 18px;
+    margin-bottom: 20px;
 }
 
 .card-title {
-    font-size: 1.05rem;
-    font-weight: 650;
-    letter-spacing: -0.02em;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+    letter-spacing: -0.025em;
 }
 
 .card-title svg {
-    width: 17px;
-    height: 17px;
+    width: 16px;
+    height: 16px;
 }
 
 .card-tag {
     background: transparent;
     padding: 2px 0;
+    color: var(--accent);
 }
 
-.skill-chip,
+.admin-card,
+.admin-summary-card,
+.login-card {
+    background: var(--card);
+    padding: 24px;
+}
+
+.subcard,
 .mini-box,
 .channel-tile,
 .connect-cta-box,
-.subcard,
 .project-cms-card,
 .cms-item-row,
 .msg-card {
-    border-radius: 8px;
+    border-radius: 5px;
     box-shadow: none;
 }
 
 .skill-chip {
     font-weight: 500;
+    border-radius: 3px;
 }
 
 .skill-chip:hover {
@@ -1555,7 +1574,39 @@ body {
 }
 
 .mini-box {
+    padding: 4px 0 4px 14px;
     background: transparent;
+    border: 0;
+    border-left: 2px solid var(--border-strong);
+}
+
+.mini-box-badge {
+    border-radius: 3px;
+}
+
+.channel-list,
+.social-stack {
+    gap: 0;
+}
+
+.channel-tile {
+    padding: 12px 0;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--border);
+    border-radius: 0;
+}
+
+.connect-cta-box {
+    padding: 0 0 0 16px;
+    background: transparent;
+    border: 0;
+    border-left: 2px solid var(--accent);
+    border-radius: 0;
+}
+
+.subcard {
+    border-radius: 5px;
 }
 
 .channel-tile,
@@ -1565,7 +1616,7 @@ body {
 
 .btn,
 .theme-toggle {
-    border-radius: 7px;
+    border-radius: 4px;
     box-shadow: none;
 }
 
@@ -1574,35 +1625,64 @@ body {
     transform: none;
 }
 
+.link-chip {
+    border-radius: 3px;
+}
+
 .floating-cta {
-    border-radius: 8px;
+    border-radius: 4px;
     box-shadow: none;
 }
 
-.admin-sidebar {
-    box-shadow: none;
+.site-footer {
+    margin-top: 32px;
+    padding-top: 16px;
 }
 
 .admin-main {
     max-width: 1440px;
 }
 
-.admin-card {
-    padding: 24px;
+@media (max-width: 960px) {
+    .bento-row-main {
+        grid-template-columns: 1fr;
+    }
+
+    #experience {
+        padding-left: 0;
+        border-left: 0;
+    }
 }
 
 @media (max-width: 720px) {
     .page-shell {
-        width: min(100% - 1.5rem, 72rem);
-        padding: 18px 0 36px;
+        width: min(100% - 1.5rem, 74rem);
+        padding: 24px 0 36px;
     }
 
     .bento-card {
-        padding: 20px;
+        padding: 22px 0;
+    }
+
+    .profile-header {
+        margin-bottom: 18px;
+        padding: 20px 0 22px;
+    }
+
+    .profile-identity {
+        gap: 18px;
     }
 
     .profile-avatar-frame {
         width: 76px;
-        height: 76px;
+        height: 96px;
     }
+
+    #experience {
+        padding-left: 0;
+    }
+}
+
+:root[data-theme="dark"] .timeline-item.is-active .timeline-period-pill {
+    border-color: rgba(208, 140, 164, 0.32);
 }
