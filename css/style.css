@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
-
 /* ==========================================================================
    Design Tokens — Light Mode Default + Dark Mode Switch
    Distinct Emerald-Teal QA Bento Theme (Zero Frameworks)
@@ -30,8 +28,8 @@
     --success-soft: rgba(22, 163, 74, 0.12);
     --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 4px 14px rgba(15, 23, 42, 0.03);
     --shadow-hover: 0 6px 20px rgba(15, 118, 110, 0.09);
-    --sans-font: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    --mono-font: "JetBrains Mono", Consolas, Menlo, Monaco, monospace;
+    --sans-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono-font: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
 :root[data-theme="dark"] {
@@ -1414,5 +1412,197 @@ dialog.bento-dialog::backdrop {
     *, *::before, *::after {
         transition: none !important;
         scroll-behavior: auto !important;
+    }
+}
+
+/* Minimal dark presentation */
+:root[data-theme="dark"] {
+    --bg: #0c100e;
+    --bg-pattern: transparent;
+    --card: #121714;
+    --subcard: #171d19;
+    --chip: #1c2420;
+    --chip-hover: #26312a;
+    --border: #28322c;
+    --border-strong: #39463d;
+    --ink: #edf2ee;
+    --muted: #a5b0a8;
+    --subtle: #7f8c83;
+    --accent: #a6c4ae;
+    --accent-bright: #c1d5c6;
+    --accent-soft: rgba(166, 196, 174, 0.1);
+    --primary: #a6c4ae;
+    --primary-hover: #bdd2c3;
+    --primary-ink: #142019;
+    --node-active: #a6c4ae;
+    --node-ring: #39463d;
+    --shadow-card: none;
+    --shadow-hover: none;
+    --sans-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono-font: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    color-scheme: dark;
+}
+
+:root[data-theme="dark"] .theme-thumb {
+    transform: translateX(18px);
+}
+
+body {
+    background-image: none;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.page-shell {
+    width: min(100% - 3rem, 72rem);
+    padding: 36px 0 52px;
+}
+
+.bento-card,
+.admin-card,
+.admin-summary-card,
+.login-card {
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+.bento-card {
+    padding: 26px;
+}
+
+.bento-card:hover,
+.subcard:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.profile-header {
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-avatar-frame {
+    width: 88px;
+    height: 88px;
+    border: 1px solid var(--border-strong);
+    border-radius: 50%;
+    box-shadow: none;
+}
+
+.profile-name-row h1 {
+    font-weight: 700;
+    letter-spacing: -0.035em;
+}
+
+.verified-badge,
+.profile-status-pill,
+.card-tag {
+    font-family: var(--sans-font);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.profile-status-pill {
+    border-radius: 6px;
+    background: transparent;
+}
+
+.bento-grid,
+.bento-row-main,
+.bento-stack {
+    gap: 18px;
+}
+
+.card-header-row {
+    margin-bottom: 18px;
+}
+
+.card-title {
+    font-size: 1.05rem;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+}
+
+.card-title svg {
+    width: 17px;
+    height: 17px;
+}
+
+.card-tag {
+    background: transparent;
+    padding: 2px 0;
+}
+
+.skill-chip,
+.mini-box,
+.channel-tile,
+.connect-cta-box,
+.subcard,
+.project-cms-card,
+.cms-item-row,
+.msg-card {
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+.skill-chip {
+    font-weight: 500;
+}
+
+.skill-chip:hover {
+    transform: none;
+}
+
+.mini-box {
+    background: transparent;
+}
+
+.channel-tile,
+.link-chip {
+    transition: border-color 160ms ease, color 160ms ease, background-color 160ms ease;
+}
+
+.btn,
+.theme-toggle {
+    border-radius: 7px;
+    box-shadow: none;
+}
+
+.btn:hover,
+.floating-cta:hover {
+    transform: none;
+}
+
+.floating-cta {
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+.admin-sidebar {
+    box-shadow: none;
+}
+
+.admin-main {
+    max-width: 1440px;
+}
+
+.admin-card {
+    padding: 24px;
+}
+
+@media (max-width: 720px) {
+    .page-shell {
+        width: min(100% - 1.5rem, 72rem);
+        padding: 18px 0 36px;
+    }
+
+    .bento-card {
+        padding: 20px;
+    }
+
+    .profile-avatar-frame {
+        width: 76px;
+        height: 76px;
     }
 }

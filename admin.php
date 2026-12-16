@@ -25,7 +25,7 @@ if ($isAuthenticated) {
 }
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -35,7 +35,9 @@ if ($isAuthenticated) {
     <script>
         (function () {
             try {
-                if (localStorage.getItem('emir-portfolio:theme') === 'dark') {
+                if (localStorage.getItem('emir-portfolio:theme') === 'light') {
+                    document.documentElement.removeAttribute('data-theme');
+                } else {
                     document.documentElement.setAttribute('data-theme', 'dark');
                 }
             } catch (e) {}
