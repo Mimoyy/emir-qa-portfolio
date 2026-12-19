@@ -63,6 +63,11 @@
   ],
   "redirects": [
     {
+      "source": "/admin.php",
+      "destination": "/admin",
+      "permanent": false
+    },
+    {
       "source": "/admin/",
       "destination": "/admin",
       "permanent": false
@@ -79,10 +84,6 @@
     },
     {
       "source": "/admin",
-      "destination": "/api/page_admin.php"
-    },
-    {
-      "source": "/admin.php",
       "destination": "/api/page_admin.php"
     }
   ]
